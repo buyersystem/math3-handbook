@@ -2096,6 +2096,9 @@ symbols:
     concept: significance-level-school
     volume: S22
     local:
+      - scope: C13/07-metropolis-hastings-gibbs
+        meaning: 'the acceptance probability $\alpha(x, y)$ of a Metropolis-Hastings kernel'
+        concept: acceptance-probability
       - scope: C13/06-general-state-chains
         meaning: 'the atom $C \times \{1\}$ of the split chain'
         concept: atom-of-chain
@@ -2959,6 +2962,10 @@ symbols:
         meaning: the ring of the p-adic integers, the closed unit ball of Q_p
       - scope: A10/03-resolutions
         meaning: 'the subsheaf of the constant sheaf with stalk 0 outside the open set U, as Z_U'
+  - latex: '. \succeq .'
+    meaning: 'the Peskun order: P dominates Q off the diagonal, as P \succeq Q'
+    concept: peskun-order
+    volume: C13
   - latex: '. \preceq .'
     meaning: a is below b in a partial order
     concept: partial-order
@@ -3372,6 +3379,9 @@ symbols:
     concept: riemann-sum
     volume: N1
     local:
+      - scope: C13/07-metropolis-hastings-gibbs
+        meaning: 'the slice $\{f > u\}$ of the slice sampler, as $S(u)$'
+        concept: slice-sampler
       - scope: D13/01-chains-and-antichains
         meaning: 'the split graph of a poset P, with the vertices x^- and x^+ and the edges x^- y^+ for x < y, as S(P)'
       - scope: N12/12-scattering
@@ -3733,6 +3743,9 @@ symbols:
     concept: independent-set
     volume: D1
     local:
+      - scope: C13/07-metropolis-hastings-gibbs
+        meaning: 'the acceptance probability of a Metropolis-Hastings kernel, as $\alpha(x, y)$'
+        concept: acceptance-probability
       - scope: D12
         meaning: the inverse Ackermann function, the least k with A_k(1) >= n
       - scope: T4/04-mordell
@@ -9782,6 +9795,9 @@ symbols:
     concept: bayes-risk
     volume: P2
     local:
+      - scope: C13/07-metropolis-hastings-gibbs
+        meaning: 'the rejection probability of a Metropolis-Hastings kernel at $x$, as $r(x)$'
+        concept: metropolis-hastings-chain
       - scope: D13/08-matroid-axioms
         meaning: 'the rank of a set A in a matroid, the size of a largest independent subset of A, as r(A); r(M) = r(E) is the rank of M'
         concept: matroid-rank-function
@@ -13124,6 +13140,9 @@ symbols:
     concept: lagrange-dual-function
     volume: C4
     local:
+      - scope: C13/07-metropolis-hastings-gibbs
+        meaning: 'the density of the proposal kernel $Q(x, \cdot)$, as $q(x, y)$'
+        concept: proposal-kernel
       - scope: A20/04-real-imaginary-roots
         meaning: 'the form x^2 - 3xy + y^2 of the matrix (2, -3; -3, 2), as q(x, y)'
       - meaning: the rate of a jump from x to y, and the rate out of x
@@ -13245,6 +13264,10 @@ symbols:
     meaning: the variance sigma^2(x) of the stochastic gradient at x
     concept: stochastic-gradient
     volume: C4
+    local:
+      - scope: C13/07-metropolis-hastings-gibbs
+        meaning: 'the asymptotic variance of $f$ for the chain $P$, as $\sigma^2(f, P)$; with the chain fixed, Chapter 8 writes it $\sigma^2_\infty(f)$'
+        concept: peskun-order
   - latex: '\bar a'
     meaning: the mean of the numbers a_1, ..., a_n of the mean example
     volume: C4
@@ -15949,6 +15972,9 @@ symbols:
     concept: kepler-equation
     volume: C8
     local:
+      - scope: C13/07-metropolis-hastings-gibbs
+        meaning: 'the scaled step: random walk Metropolis in dimension $d$ uses the step $\ell/\sqrt{d}$'
+        concept: random-walk-metropolis
       - scope: C8/03-variational-principles
         meaning: the length of a closed curve or a rope, or half the distance of two rings
       - scope: C8/07-hamiltonian-mechanics
@@ -25583,6 +25609,11 @@ symbols:
   - latex: '\check{X}_n'
     meaning: 'the split chain $(X_n, Y_n)$, the state with its coin'
     concept: split-chain
+    volume: C13
+  # C13 Monte Carlo Methods, Chapter 7
+  - latex: 'K_i'
+    meaning: 'the Gibbs kernel that redraws the coordinate $i$ from its conditional law'
+    concept: gibbs-sampler
     volume: C13
   # F10 Topos Theory, Chapter 11
   - latex: '\mathbb{A}'
