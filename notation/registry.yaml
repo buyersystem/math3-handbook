@@ -10538,6 +10538,8 @@ symbols:
         meaning: 'the local discrepancy $A([0, a))/n - \lvert a \rvert_\times$ of a point set'
       - scope: D15/06-streaming-sketches
         meaning: 'the failure probability'
+      - scope: D6
+        meaning: 'the staircase partition (n - 1, n - 2, ..., 1, 0) in n variables'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -17177,6 +17179,8 @@ symbols:
         meaning: 'the Newton step of a self-concordant function phi at x, as n(x) = -\nabla^2 \phi(x)^{-1} \nabla \phi(x)'
       - scope: C23/03-structured-populations
         meaning: 'the density of the females of age a at the time t, as n(t, a)'
+      - scope: D6
+        meaning: 'the sum of (i - 1) \lambda_i over the parts of a partition \lambda, as n(\lambda)'
   - latex: 'w_0'
     meaning: the longest element of the Weyl group
     concept: longest-element
@@ -22979,6 +22983,10 @@ symbols:
   - latex: 's_\lambda'
     meaning: 'the soft threshold, which moves a number by \lambda in the direction of 0 and stops there'
     volume: P7
+    local:
+      - scope: D6
+        meaning: 'the Schur function of a partition \lambda, the sum of x^T over the semistandard tableaux T of shape \lambda, and s_{\lambda/\mu} for a skew shape'
+        concept: schur-function
   - latex: '\mathrm{CV}(h)'
     meaning: 'the criterion of cross-validation for the bandwidth h of a kernel density estimate'
     concept: cross-validation
@@ -26292,3 +26300,15 @@ symbols:
     meaning: 'the classifying space \operatorname{Gr}_k(\mathbb{C}^\infty) of the unitary group U(k), as BU(k)'
     concept: classifying-space
     volume: G11
+  # D6 Algebraic Combinatorics, Chapter 4
+  - latex: '\nu^\vee'
+    meaning: 'the complement (N - \nu_m, ..., N - \nu_1) of a partition \nu in the box with m rows of length N'
+    volume: D6
+  - latex: '\tilde{s}_\lambda'
+    meaning: 'the quotient a_{\lambda + \delta}/a_\delta of two alternants in n variables'
+    concept: bialternant-formula
+    volume: D6
+  - latex: '\operatorname{ct}(.)'
+    meaning: 'the content j - i of the cell c = (i, j) of a diagram, as ct(c)'
+    concept: hook-content-formula
+    volume: D6
